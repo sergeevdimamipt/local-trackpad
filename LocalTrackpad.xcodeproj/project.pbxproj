@@ -1,0 +1,461 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000012 /* TrackpadProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000001 /* TrackpadProtocol.swift */; };
+		000000000000000000000013 /* LocalTrackpadMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000003 /* LocalTrackpadMacApp.swift */; };
+		000000000000000000000014 /* PairingImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000004 /* PairingImage.swift */; };
+		000000000000000000000015 /* PointerControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000005 /* PointerControl.swift */; };
+		000000000000000000000016 /* TrackpadHost.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000006 /* TrackpadHost.swift */; };
+		00000000000000000000001F /* TrackpadProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000001 /* TrackpadProtocol.swift */; };
+		000000000000000000000020 /* LocalTrackpadPhoneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000009 /* LocalTrackpadPhoneApp.swift */; };
+		000000000000000000000021 /* QRScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000A /* QRScanner.swift */; };
+		000000000000000000000022 /* TrackpadClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000B /* TrackpadClient.swift */; };
+		000000000000000000000023 /* TrackpadSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000C /* TrackpadSurface.swift */; };
+		00000000000000000000002C /* TrackpadProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000001 /* TrackpadProtocol.swift */; };
+		00000000000000000000002D /* TrackpadTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000F /* TrackpadTests.swift */; };
+		00000000000000000000002E /* PairingImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000004 /* PairingImage.swift */; };
+		00000000000000000000002F /* TrackpadHost.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000006 /* TrackpadHost.swift */; };
+		000000000000000000000030 /* TrackpadClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000B /* TrackpadClient.swift */; };
+		000000000000000000000043 /* RememberedPeerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000041 /* RememberedPeerStore.swift */; };
+		000000000000000000000044 /* RememberedPeerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000041 /* RememberedPeerStore.swift */; };
+		000000000000000000000045 /* RememberedPeerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000041 /* RememberedPeerStore.swift */; };
+		000000000000000000000046 /* TrackpadKeyboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000042 /* TrackpadKeyboard.swift */; };
+		000000000000000000000047 /* TrackpadSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000C /* TrackpadSurface.swift */; };
+		000000000000000000000049 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000048 /* Assets.xcassets */; };
+		00000000000000000000004B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000004A /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000001 /* TrackpadProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackpadProtocol.swift; sourceTree = "<group>"; };
+		000000000000000000000003 /* LocalTrackpadMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalTrackpadMacApp.swift; sourceTree = "<group>"; };
+		000000000000000000000004 /* PairingImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingImage.swift; sourceTree = "<group>"; };
+		000000000000000000000005 /* PointerControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PointerControl.swift; sourceTree = "<group>"; };
+		000000000000000000000006 /* TrackpadHost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackpadHost.swift; sourceTree = "<group>"; };
+		000000000000000000000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		000000000000000000000009 /* LocalTrackpadPhoneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalTrackpadPhoneApp.swift; sourceTree = "<group>"; };
+		00000000000000000000000A /* QRScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRScanner.swift; sourceTree = "<group>"; };
+		00000000000000000000000B /* TrackpadClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackpadClient.swift; sourceTree = "<group>"; };
+		00000000000000000000000C /* TrackpadSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackpadSurface.swift; sourceTree = "<group>"; };
+		00000000000000000000000D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		00000000000000000000000F /* TrackpadTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackpadTests.swift; sourceTree = "<group>"; };
+		000000000000000000000011 /* LocalTrackpadMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LocalTrackpadMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		00000000000000000000001E /* LocalTrackpadPhone.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LocalTrackpadPhone.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		00000000000000000000002B /* LocalTrackpadTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LocalTrackpadTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000041 /* RememberedPeerStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RememberedPeerStore.swift; sourceTree = "<group>"; };
+		000000000000000000000042 /* TrackpadKeyboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackpadKeyboard.swift; sourceTree = "<group>"; };
+		000000000000000000000048 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		00000000000000000000004A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		00000000000000000000004C /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000018 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000025 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000032 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000002 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000001 /* TrackpadProtocol.swift */,
+				000000000000000000000041 /* RememberedPeerStore.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		000000000000000000000008 /* Mac */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000003 /* LocalTrackpadMacApp.swift */,
+				000000000000000000000048 /* Assets.xcassets */,
+				000000000000000000000004 /* PairingImage.swift */,
+				000000000000000000000005 /* PointerControl.swift */,
+				000000000000000000000006 /* TrackpadHost.swift */,
+				000000000000000000000007 /* Info.plist */,
+			);
+			path = Mac;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000E /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000009 /* LocalTrackpadPhoneApp.swift */,
+				00000000000000000000004C /* Signing.xcconfig */,
+				00000000000000000000004A /* Assets.xcassets */,
+				00000000000000000000000A /* QRScanner.swift */,
+				00000000000000000000000B /* TrackpadClient.swift */,
+				00000000000000000000000C /* TrackpadSurface.swift */,
+				000000000000000000000042 /* TrackpadKeyboard.swift */,
+				00000000000000000000000D /* Info.plist */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		000000000000000000000010 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000F /* TrackpadTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		000000000000000000000038 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000011 /* LocalTrackpadMac.app */,
+				00000000000000000000001E /* LocalTrackpadPhone.app */,
+				00000000000000000000002B /* LocalTrackpadTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000039 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000002 /* Shared */,
+				000000000000000000000008 /* Mac */,
+				00000000000000000000000E /* iOS */,
+				000000000000000000000010 /* Tests */,
+				000000000000000000000038 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00000000000000000000001D /* LocalTrackpadMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000001C /* Build configuration list for PBXNativeTarget "LocalTrackpadMac" */;
+			buildPhases = (
+				000000000000000000000017 /* Sources */,
+				000000000000000000000018 /* Frameworks */,
+				000000000000000000000019 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LocalTrackpadMac;
+			productName = LocalTrackpadMac;
+			productReference = 000000000000000000000011 /* LocalTrackpadMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		00000000000000000000002A /* LocalTrackpadPhone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000029 /* Build configuration list for PBXNativeTarget "LocalTrackpadPhone" */;
+			buildPhases = (
+				000000000000000000000024 /* Sources */,
+				000000000000000000000025 /* Frameworks */,
+				000000000000000000000026 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LocalTrackpadPhone;
+			productName = LocalTrackpadPhone;
+			productReference = 00000000000000000000001E /* LocalTrackpadPhone.app */;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000037 /* LocalTrackpadTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000036 /* Build configuration list for PBXNativeTarget "LocalTrackpadTests" */;
+			buildPhases = (
+				000000000000000000000031 /* Sources */,
+				000000000000000000000032 /* Frameworks */,
+				000000000000000000000033 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LocalTrackpadTests;
+			productName = LocalTrackpadTests;
+			productReference = 00000000000000000000002B /* LocalTrackpadTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		00000000000000000000003D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = 00000000000000000000003C /* Build configuration list for PBXProject "LocalTrackpad" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				Base,
+			);
+			mainGroup = 000000000000000000000039;
+			productRefGroup = 000000000000000000000038 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				00000000000000000000001D /* LocalTrackpadMac */,
+				00000000000000000000002A /* LocalTrackpadPhone */,
+				000000000000000000000037 /* LocalTrackpadTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000019 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000049 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000026 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000004B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000033 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000017 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000043 /* RememberedPeerStore.swift in Sources */,
+				000000000000000000000012 /* TrackpadProtocol.swift in Sources */,
+				000000000000000000000013 /* LocalTrackpadMacApp.swift in Sources */,
+				000000000000000000000014 /* PairingImage.swift in Sources */,
+				000000000000000000000015 /* PointerControl.swift in Sources */,
+				000000000000000000000016 /* TrackpadHost.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000024 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000046 /* TrackpadKeyboard.swift in Sources */,
+				000000000000000000000044 /* RememberedPeerStore.swift in Sources */,
+				00000000000000000000001F /* TrackpadProtocol.swift in Sources */,
+				000000000000000000000020 /* LocalTrackpadPhoneApp.swift in Sources */,
+				000000000000000000000021 /* QRScanner.swift in Sources */,
+				000000000000000000000022 /* TrackpadClient.swift in Sources */,
+				000000000000000000000023 /* TrackpadSurface.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000031 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000047 /* TrackpadSurface.swift in Sources */,
+				000000000000000000000045 /* RememberedPeerStore.swift in Sources */,
+				00000000000000000000002C /* TrackpadProtocol.swift in Sources */,
+				00000000000000000000002D /* TrackpadTests.swift in Sources */,
+				00000000000000000000002E /* PairingImage.swift in Sources */,
+				00000000000000000000002F /* TrackpadHost.swift in Sources */,
+				000000000000000000000030 /* TrackpadClient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00000000000000000000001A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Mac/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Тачпад для Mac";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				PRODUCT_BUNDLE_IDENTIFIER = local.trackpad.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		00000000000000000000001B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Mac/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Тачпад для Mac";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				PRODUCT_BUNDLE_IDENTIFIER = local.trackpad.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		000000000000000000000027 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 00000000000000000000004C /* Signing.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Тачпад";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				PRODUCT_BUNDLE_IDENTIFIER = local.trackpad.phone;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		000000000000000000000028 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 00000000000000000000004C /* Signing.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iOS/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Тачпад";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				PRODUCT_BUNDLE_IDENTIFIER = local.trackpad.phone;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		000000000000000000000034 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.trackpad.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		000000000000000000000035 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.trackpad.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		00000000000000000000003A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				MARKETING_VERSION = 1.0;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		00000000000000000000003B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				MARKETING_VERSION = 1.0;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00000000000000000000001C /* Build configuration list for PBXNativeTarget "LocalTrackpadMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000001A /* Debug */,
+				00000000000000000000001B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000029 /* Build configuration list for PBXNativeTarget "LocalTrackpadPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000027 /* Debug */,
+				000000000000000000000028 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000036 /* Build configuration list for PBXNativeTarget "LocalTrackpadTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000034 /* Debug */,
+				000000000000000000000035 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000003C /* Build configuration list for PBXProject "LocalTrackpad" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000003A /* Debug */,
+				00000000000000000000003B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 00000000000000000000003D /* Project object */;
+}
